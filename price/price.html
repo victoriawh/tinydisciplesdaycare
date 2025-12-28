@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Tiny Disciples Preschool & Childcare — Pricing</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="icon" type="image/png" href="../images/favicon.ico">
+</head>
+
+<body class="bg-light">
+    <header class="bg-warning-subtle text-warning-emphasis p-3">
+        <h2 class="m-0">Tiny Disciples Preschool & Childcare</h2>
+        <nav class="navbar navbar-expand-md navbar-light bg-warning-subtle">
+            <div class="container-fluid">
+                <a class="navbar-brand text-warning-emphasis" href="#">Pricing</a>
+                <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav me-auto mb-2 mb-md-0">
+                        <li class="nav-item"><a class="nav-link text-warning-emphasis" href="../index.html">Home</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link text-warning-emphasis"
+                                href="../service/service.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link text-warning active" href="#">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link text-warning-emphasis" href="../about/about.html">About
+                                Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+        <div class="text-center mb-5">
+            <img src="../images/logo.png" width="200" height="200" class="mb-3" alt="logo">
+            <h1 class="h2 text-warning-emphasis">Get a Quote</h1>
+            <p class="lead text-warning-emphasis">Review the services list, select all services that apply and proceed
+                to get a quotation.
+            </p>
+        </div>
+
+        <div class="col-md-8 mx-auto">
+            <form id="quoteForm" class="needs-validation" novalidate>
+
+
+                <h4 class="mb-3 text-warning-emphasis">Student Information</h4>
+                <div class="col-sm-6">
+                    <label class="form-label text-warning-emphasis">*First name</label>
+                    <input type="text" class="form-control" id="studentFirst" required>
+                    <div class="invalid-feedback">Student first name is required.</div>
+                </div>
+
+                <div class="col-sm-6">
+                    <label class="form-label text-warning-emphasis">*Last name</label>
+                    <input type="text" class="form-control" id="studentLast" required>
+                    <div class="invalid-feedback">Student last name is required.</div>
+                </div>
+
+                <div class="col-sm-6">
+                    <label class="form-label text-warning-emphasis">*Date of Birth</label>
+                    <input type="date" class="form-control" id="studentDob" required>
+                    <div class="invalid-feedback">Please enter the student’s date of birth.</div>
+                </div>
+
+                <hr class="my-4">
+
+
+                <h4 class="mb-3 text-warning-emphasis">Parent Information</h4>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <label for="parentFirst" class="form-label text-warning-emphasis">*First Name</label>
+                        <input id="parentFirst" type="text" class="form-control" required>
+                        <div class="invalid-feedback">Parent first name is required.</div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <label for="parentLast" class="form-label text-warning-emphasis">*Last Name</label>
+                        <input id="parentLast" type="text" class="form-control" required>
+                        <div class="invalid-feedback">Parent last name is required.</div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <label for="phone" class="form-label text-warning-emphasis">*Phone Number</label>
+                        <input id="phone" type="tel" class="form-control" required>
+                        <div class="invalid-feedback">Phone Number is required.</div>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="parentEmail" class="form-label text-warning-emphasis">*Email</label>
+                        <input id="parentEmail" type="email" class="form-control" required>
+                        <div class="invalid-feedback">Parent email is required.</div>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="parentAddress" class="form-label text-warning-emphasis">Address</label>
+                        <input id="parentAddress" type="text" class="form-control">
+                    </div>
+                </div>
+
+                <hr class="my-4">
+                <h4 class="mb-3 text-warning-emphasis">Services</h4>
+
+                <div class="dropdown mb-2">
+                    <button id="servicesToggleBtn" class="btn btn-outline-warning dropdown-toggle services-toggle"
+                        type="button" data-bs-toggle="dropdown" data-bs-auto-close="false" aria-expanded="false">
+                        Select Services
+                    </button>
+
+                    <ul class="dropdown-menu p-3" aria-labelledby="servicesToggleBtn" style="min-width:300px;">
+                        <li class="mb-2">
+                            <div class="form-check">
+                                <input class="form-check-input service-option" id="svc-nursery" type="checkbox"
+                                    data-price="550" value="Nursery">
+                                <label class="form-check-label" for="svc-nursery">Nursery — <span
+                                        class="service-price">$550</span></label>
+                            </div>
+                        </li>
+
+                        <li class="mb-2">
+                            <div class="form-check">
+                                <input class="form-check-input service-option" id="svc-preschool" type="checkbox"
+                                    data-price="500" value="Preschool">
+                                <label class="form-check-label" for="svc-preschool">Preschool — <span
+                                        class="service-price">$500</span></label>
+                            </div>
+                        </li>
+
+                        <li class="mb-2">
+                            <div class="form-check">
+                                <input class="form-check-input service-option" id="svc-stemlab" type="checkbox"
+                                    data-price="100" value="STEM Lab">
+                                <label class="form-check-label" for="svc-stemlab">STEM Lab — <span
+                                        class="service-price">$100</span></label>
+                            </div>
+                        </li>
+
+                        <li class="mb-2">
+                            <div class="form-check">
+                                <input class="form-check-input service-option" id="svc-aftercare" type="checkbox"
+                                    data-price="150" value="After Care">
+                                <label class="form-check-label" for="svc-aftercare">After Care — <span
+                                        class="service-price">$150</span></label>
+                            </div>
+                        </li>
+
+                        <li class="mb-2">
+                            <div class="form-check">
+                                <input class="form-check-input service-option" id="svc-summercamp" type="checkbox"
+                                    data-price="200" value="Summer Camp">
+                                <label class="form-check-label" for="svc-summercamp">Summer Camp — <span
+                                        class="service-price">$200</span></label>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="form-check">
+                                <input class="form-check-input service-option" id="svc-bus" type="checkbox"
+                                    data-price="50" value="School Bus">
+                                <label class="form-check-label" for="svc-bus">School Bus — <span
+                                        class="service-price">$50</span></label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+
+                <div id="serviceBadges" class="service-badges" aria-live="polite"></div>
+                <div id="serviceError" class="invalid-feedback d-block d-none">
+                    Must select at least one service.
+                </div>
+                <hr class="my-4">
+                <h4 class="mb-3 text-warning-emphasis">Meals (optional)</h4>
+
+                <p class="lead fs-6 text-warning-emphasis">Dinner is only available with Aftercare Service</p>
+
+                <div class="d-flex gap-2 flex-wrap mb-3" id="mealsGroup">
+                    <input type="checkbox" class="btn-check meal-option" id="meal-breakfast" data-price="15">
+                    <label class="btn btn-outline-warning" for="meal-breakfast">Breakfast — $15</label>
+
+                    <input type="checkbox" class="btn-check meal-option" id="meal-lunch" data-price="25">
+                    <label class="btn btn-outline-warning" for="meal-lunch">Lunch — $25</label>
+
+                    <input type="checkbox" class="btn-check meal-option" id="meal-snacks" data-price="20">
+                    <label class="btn btn-outline-warning" for="meal-snacks">Snacks — $20</label>
+
+                    <input type="checkbox" class="btn-check meal-option" id="meal-juice" data-price="10">
+                    <label class="btn btn-outline-warning" for="meal-juice">Juice — $10</label>
+
+                    <input type="checkbox" class="btn-check meal-option" id="meal-dinner" data-price="30" disabled>
+                    <label class="btn btn-outline-warning disabled-label" for="meal-dinner" id="mealDinnerLabel">Dinner
+                        —
+                        $30</label>
+                </div>
+
+
+                <button class="btn btn-warning btn-lg w-100" type="submit">Submit for a Quote</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="mt-auto bg-warning-subtle text-warning-emphasis p-4">
+        <div class="container">
+            <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                <li class="nav-item"><a href="../index.html" class="nav-link px-2 text-warning-emphasis">Home</a></li>
+                <li class="nav-item"><a href="../service/service.html"
+                        class="nav-link px-2 text-warning-emphasis">Services</a></li>
+                <li class="nav-item"><a href="../price/price.html"
+                        class="nav-link px-2 text-warning-emphasis">Pricing</a></li>
+                <li class="nav-item"><a href="../about/about.html" class="nav-link px-2 text-warning-emphasis">About
+                        Us</a></li>
+            </ul>
+            <p class="text-center text-warning-emphasis mb-0">&copy; 2025 Tiny Disciples Preschool & Childcare</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="../js/validation.js"></script>
+</body>
+
+</html>
